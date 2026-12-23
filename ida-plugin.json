@@ -2,7 +2,7 @@
   "IDAMetadataDescriptorVersion": 1,
   "plugin": {
     "name": "climacros",
-    "version": "1.0.5",
+    "version": "1.0.6",
     "entryPoint": "climacros",
     "description": "Productivity tool for defining and using static or dynamic macros in IDA's command line interfaces (IDC, Python, WinDbg, BochDbg, gdb, etc.).",
     "urls": {
